@@ -1,6 +1,6 @@
 # Get in touch
 
-If you want to get in contact with REALISE and our research, please email the lab head [Diego Elias Costa](/teamInfo/diego) at  [diego.costa@concordia.ca](mailto:diego@example.com)
+If you want to get in contact with REALISE and our research, please email the lab head [Diego Elias Costa](/teamInfo/diego) at  [diego.costa@concordia.ca](mailto:diego.costa@concordia.ca)
 
 
 ## Locations
@@ -51,16 +51,13 @@ A few good reasons to join our lab:
 
 A degree in computer science, computer engineering, or software engineering is expected. However, if you have a major in adjacent areas (e.g., electrical engineering, mathematics, physics) and have a strong programming background, you are also encouraged to apply. If you come from a completely different area, you should justify (with strong arguments) in your cover letter why you want to switch to software engineering.
 
-If you are interested in joining my research group, please submit your application using the DearProf system: 
-- [PhD Position application](https://dearprof.com/positions/67910b7f06160210cd43c880/apply)
-- [MSc Position application](https://dearprof.com/positions/67910ccb06160210cd43c881/apply)
+If you are interested in joining my research group, please email [diego.costa@concordia.ca](mailto:diego.costa@concordia.ca) with the subject line **"[PhD Application] Your Name to REALISE Lab"** (or **"[MSc Application] Your Name to REALISE Lab"**), and include:
 
-<!-- contact [diego.costa@concordia.ca](mailto:diego.costa@concordia.ca) and include: -->
-
-<!-- - Your CV -->
-<!-- - Brief cover letter including: your research interests, outline of previous research experience, preferred start date. You get a bonus point if you include which research topic you are interested in, or which papers from our group have caught your attention (see [Publications](/publications)). -->
-<!-- - Unofficial transcripts -->
-<!-- - (Optional) Sample of your papers (if you have any) -->
+- Your CV
+- A brief cover letter including your research interests, an outline of previous research experience, and your preferred start date. You get a bonus point if you say which research topic interests you, or which papers from our group caught your attention (see [Publications](/publications)).
+- Unofficial transcripts
+- The word "capybara" somewhere in your email, so we know you read this page
+- (Optional) A sample of your papers (if you have any)
 
 ## Important Tips
 
