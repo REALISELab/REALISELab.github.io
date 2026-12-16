@@ -3,6 +3,8 @@ slug: frqnt-project
 title: FRQNT funds a research project to support open source library maintainers
 tags: [grant]
 author: Diego Elias Costa
+venue: "FRQNT"
+kind: "Research grant"
 ---
 
 I am thrilled to announce that FRQNT has funded our research program “Harnessing Software Ecosystems to Support Library Maintainers”, as part of the [Support for New Academics program](https://frq.gouv.qc.ca/en/program/research-support-for-new-academics-frqnt/).

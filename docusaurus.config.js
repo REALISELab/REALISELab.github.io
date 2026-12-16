@@ -59,6 +59,7 @@ const config = {
           showReadingTime: true,
           blogSidebarTitle: 'Recent Posts',
           blogSidebarCount: 10,
+          postsPerPage: 'ALL',
         
         },
 

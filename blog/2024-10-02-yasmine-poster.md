@@ -3,6 +3,7 @@ slug: yasmine-poster
 title: Poster Presentation by Yasmine at the Undergraduate Research Showcase 
 tags: [presentation]
 author: Diego Elias Costa
+image: /img/YasminePP1.jpeg
 ---
 
 ![Yasmine's Presentation](../static/img/YasminePP1.jpeg)

@@ -3,6 +3,7 @@ slug: adam-yasmine-farewell
 title: Farewell Celebration for Our Interns Adam and Yasmine
 tags: [Internship]
 author: Mohamed Bilel Besbes
+image: /img/adam-yasmine-farewell-1.jpeg
 ---
 
 ![Group Photo](../static/img/adam-yasmine-farewell-1.jpeg)

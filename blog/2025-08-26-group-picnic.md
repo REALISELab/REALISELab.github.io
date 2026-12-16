@@ -3,6 +3,7 @@ slug: group-hike-2025
 title: Group summer Hike 2025
 tags: [event]
 author: Mohamed Bilel Besbes
+image: /img/group-pic-summer-2025.jpeg
 ---
 
 
