@@ -5,6 +5,9 @@ import PartnersMainPage from "./PartnersOnHomePage";
 import { news } from "../../content/HomeNews";
 import { FaNewspaper } from "react-icons/fa";
 
+// Only the most recent entries of content/HomeNews.js are shown on the homepage.
+const LATEST_NEWS_COUNT = 5;
+
 export default function Example() {
   return (
     <Layout>
@@ -19,7 +22,7 @@ export default function Example() {
         </div>
         <div className="extra-black-space"></div>
       </div>
-      <div className="lg:flex lg:justify-center lg:px-[200px] flex-wrap py-12">
+      <div className="mx-auto max-w-7xl px-6 lg:px-8 py-12">
 
         <div className="w-full flex flex-col md:flex-row md:justify-between mx-auto px-8">
           <div className="w-full">
@@ -81,7 +84,7 @@ export default function Example() {
               <h2>Latest News</h2>
             </div>
           </span>
-          {news.map((item, index) => (
+          {news.slice(0, LATEST_NEWS_COUNT).map((item, index) => (
             <div
               className="my-4 relative text-left mb-12 hover:scale-105 duration-150"
               key={index}
@@ -99,6 +102,13 @@ export default function Example() {
               <p className="ml-10">{item.description}</p>
             </div>
           ))}
+          {news.length > LATEST_NEWS_COUNT && (
+            <div className="flex justify-center mb-16">
+              <a href="/blog" className="text-blue-500 underline text-lg">
+                See all news →
+              </a>
+            </div>
+          )}
           <span className="my-4 relative text-left mb-12 hover:scale-105 duration-150">
             <div className="flex justify-center gap-2">
               <h1>Our Partners</h1>

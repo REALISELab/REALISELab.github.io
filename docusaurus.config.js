@@ -124,6 +124,11 @@ const config = {
              label: "News",
              position: "left",
            },
+           {
+            to: "/gallery",
+             label: "Gallery",
+             position: "left",
+           },
           //  {
           //   to: "/apply",
           //   label: "Apply",
