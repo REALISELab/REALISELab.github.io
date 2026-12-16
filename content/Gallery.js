@@ -12,14 +12,6 @@ export const gallery = [
         ],
     },
     {
-        title: 'Student volunteers at FSE 2026',
-        date: '2026',
-        description: 'Lab members joined the student volunteer team at FSE 2026 in Montreal.',
-        photos: [
-            { src: 'img/leonardo-fse2026-volunteers.jpg' },
-        ],
-    },
-    {
         title: 'REALISE Lab summer gathering 2026',
         date: 'August 2026',
         description: 'Our summer get-together with good food and good company.',
@@ -37,6 +29,19 @@ export const gallery = [
         photos: [
             { src: 'img/kawsar-thesis-defense-2026-lab.jpg', caption: 'Celebrating with the lab after the defense' },
             { src: 'img/kawsar-thesis-defense-2026.jpg', caption: 'Kawsar with the examination committee' },
+        ],
+    },
+    {
+        title: 'FSE 2026 in Montreal',
+        date: 'July 2026',
+        description: 'FSE 2026 came to Montreal, hosted at Concordia, and many lab members joined the student volunteer team.',
+        photos: [
+            { src: 'img/leonardo-fse2026-volunteers.jpg', caption: 'The student volunteer team' },
+            { src: 'img/fse2026-1.jpg', caption: 'At the registration desk' },
+            { src: 'img/fse2026-2.jpg', caption: 'In a session' },
+            { src: 'img/fse2026-3.jpg', caption: 'Coffee break' },
+            { src: 'img/fse2026-4.jpg', caption: 'Coffee break' },
+            { src: 'img/fse2026-5.jpg', caption: 'At the conference reception' },
         ],
     },
     {
