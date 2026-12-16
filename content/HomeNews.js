@@ -1,6 +1,11 @@
 export const news = [
 
     {
+        title: 'Farewell to Leonardo, who has finished his six-month research visit at the REALISE Lab. We will miss you!',
+        description: 'December, 2026',
+        href: 'blog/leonardo-farewell'
+    },
+    {
         title: 'Congratulations to Kawsar, who successfully defended his MSc thesis "Beyond Compliance: A Large Scale Study on the Completeness and Consistency of the GitHub SBOMs"!',
         description: 'July, 2026',
         href: 'blog/kawsar-msc-defense'
