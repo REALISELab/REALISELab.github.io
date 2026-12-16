@@ -3,12 +3,14 @@ export const news = [
     {
         title: 'Farewell to Leonardo, who has finished his six-month research visit at the REALISE Lab. We will miss you!',
         description: 'December, 2026',
-        href: 'blog/leonardo-farewell'
+        href: 'blog/leonardo-farewell',
+        image: '/img/leonardo-farewell-2026.jpg'
     },
     {
         title: 'Congratulations to Kawsar, who successfully defended his MSc thesis "Beyond Compliance: A Large Scale Study on the Completeness and Consistency of the GitHub SBOMs"!',
         description: 'July, 2026',
-        href: 'blog/kawsar-msc-defense'
+        href: 'blog/kawsar-msc-defense',
+        image: '/img/kawsar-thesis-defense-2026.jpg'
     },
     {
         title: 'Two papers "Rethinking Training Data for Generating Code Review Comments" and "What\'s Inside a GitHub Repository? An Empirical Study on the Contents of 10K Projects" have been accepted at the ICSME 2026 NIER track!',
@@ -18,7 +20,8 @@ export const news = [
     {
         title: 'Congratulations to Bilel, who successfully defended his MSc thesis "Exploring Statistical Change Point Detection Techniques for Performance Anomaly Detection at Mozilla"!',
         description: 'June, 2026',
-        href: 'blog/bilel-msc-defense'
+        href: 'blog/bilel-msc-defense',
+        image: '/img/bilel-thesis-defense-2026.jpeg'
     },
     {
         title: 'Our tutorial "Evaluating and Improving the Quality of LLM-Generated Code" has been accepted at FSE 2026! Please join our tutorial at FSE!',
