@@ -20,6 +20,16 @@ export const gallery = [
         ],
     },
     {
+        title: 'REALISE Lab summer gathering 2026',
+        date: 'August 2026',
+        description: 'Our summer get-together with good food and good company.',
+        photos: [
+            { src: 'img/summer-gathering-2026-1.jpg' },
+            { src: 'img/summer-gathering-2026-2.jpg', caption: 'Dinner on the deck' },
+            { src: 'img/summer-gathering-2026-3.jpg', caption: 'Dinner on the deck' },
+        ],
+    },
+    {
         title: "Kawsar's MSc defense",
         date: 'July 2026',
         description: 'Kawsar defended his MSc thesis on GitHub SBOMs.',
@@ -39,13 +49,44 @@ export const gallery = [
         ],
     },
     {
-        title: 'Summer hike on Mont Royal',
+        title: 'ICSE 2026 in Rio de Janeiro',
+        date: 'April 2026',
+        description: 'The lab at ICSE 2026, the 48th International Conference on Software Engineering, in Rio de Janeiro, Brazil.',
+        photos: [
+            { src: 'img/icse2026-rio-1.jpg', caption: 'At the conference venue' },
+            { src: 'img/icse2026-rio-2.jpg', caption: 'ICSE in Rio' },
+            { src: 'img/icse2026-rio-3.jpg', caption: 'Presenting our paper on community-based analytics for library maintainers' },
+        ],
+    },
+    {
+        title: 'Farewell to our summer interns Uswah and Anchi',
+        date: 'September 2025',
+        description: 'Saying goodbye to our 2025 summer interns Uswah Yusuf and Anchi Li as their internships came to an end.',
+        photos: [
+            { src: 'img/anchi-farewell-2025-1.jpg' },
+            { src: 'img/anchi-farewell-2025-2.jpg', caption: 'Time for cake' },
+            { src: 'img/anchi-farewell-2025-3.jpg', caption: 'Pizza lunch with the lab' },
+        ],
+    },
+    {
+        title: 'REALISE Lab summer gathering 2025',
         date: 'August 2025',
-        description: 'Our yearly summer hike on Mont Royal.',
+        description: 'Our summer hike on Mont Royal, with a stop at Beaver Lake and the view of Montreal from the top.',
         href: '/blog/group-hike-2025',
         photos: [
+            { src: 'img/summer-gathering-2025-3.jpg', caption: 'At the Mont Royal lookout' },
             { src: 'img/group-pic-summer-2025.jpeg', caption: 'Stop at Beaver Lake' },
             { src: 'img/group-pic-summer-2025-2.jpeg', caption: 'The Montreal skyline from the summit' },
+            { src: 'img/summer-gathering-2025-1.jpg', caption: 'At the Mont Royal lookout' },
+            { src: 'img/summer-gathering-2025-2.jpg', caption: 'At the Mont Royal lookout' },
+        ],
+    },
+    {
+        title: 'REALISE Lab end-of-year lunch 2024',
+        date: 'December 2024',
+        description: 'Our end-of-year lunch to wrap up 2024 together.',
+        photos: [
+            { src: 'img/end-of-year-lunch-2024-1.jpg' },
         ],
     },
     {
@@ -59,7 +100,17 @@ export const gallery = [
         ],
     },
     {
-        title: 'Farewell to our interns',
+        title: 'Life in the lab',
+        date: 'August 2024',
+        description: 'Everyday moments with the REALISE Lab team.',
+        photos: [
+            { src: 'img/life-in-the-lab-2024-1.jpg', caption: 'The team in the lab' },
+            { src: 'img/life-in-the-lab-2024-2.jpg', caption: 'The team in the lab' },
+            { src: 'img/life-in-the-lab-2024-3.jpg', caption: 'The team in the lab' },
+        ],
+    },
+    {
+        title: 'Farewell to our summer interns Adam and Yasmine',
         date: 'August 2024',
         description: 'Cake and cards to say goodbye to our summer interns Adam and Yasmine.',
         href: '/blog/adam-yasmine-farewell',
@@ -79,12 +130,14 @@ export const gallery = [
         ],
     },
     {
-        title: 'Lab group photo',
+        title: 'REALISE Lab summer gathering 2024',
         date: 'Summer 2024',
-        description: 'The REALISE Lab team in summer 2024.',
-        href: '/team',
+        description: 'Our summer 2024 hike on Mont Royal, from the lookout over Montreal to Beaver Lake.',
         photos: [
-            { src: 'img/group-pic-summer-2024.jpg' },
+            { src: 'img/group-pic-summer-2024.jpg', caption: 'At the Mont Royal lookout' },
+            { src: 'img/summer-gathering-2024-1.jpg', caption: 'By Beaver Lake' },
+            { src: 'img/summer-gathering-2024-2.jpg', caption: 'By Beaver Lake' },
+            { src: 'img/summer-gathering-2024-3.jpg', caption: 'By Beaver Lake' },
         ],
     },
     {
@@ -100,11 +153,35 @@ export const gallery = [
     {
         title: 'Best presentation award at MSR 2024',
         date: 'April 2024',
-        description: 'Rachna received the best presentation award at MSR 2024.',
+        description: 'Rachna received the best presentation award at MSR 2024, held with ICSE 2024 in Lisbon.',
         href: '/blog/msr-data-challenge',
         photos: [
+            { src: 'img/msr2024-award-1.jpg', caption: 'On stage at the MSR 2024 awards' },
             { src: 'img/2024-04-14_RachnaAward.jpg', caption: 'Receiving the award' },
+            { src: 'img/msr2024-award-2.jpg', caption: 'Celebrating the award' },
             { src: 'img/2024-04-14_RachnaPresentation.jpg', caption: 'Presenting at MSR' },
+        ],
+    },
+    {
+        title: 'Total solar eclipse',
+        date: 'April 2024',
+        description: 'The lab took a break to watch the total solar eclipse at Parc Jean-Drapeau in Montreal, a once-in-a-lifetime event.',
+        href: '/blog/montreal-solar-eclipse',
+        photos: [
+            { src: 'img/solar-eclipse-2024-1.jpg', caption: 'Eclipse glasses on' },
+            { src: 'img/solar-eclipse-2024-2.jpg', caption: 'Huge crowds at Parc Jean-Drapeau' },
+            { src: 'img/solar-eclipse-2024-3.jpg' },
+            { src: 'img/solar-eclipse-2024-4.jpg', caption: 'The eclipse overhead' },
+        ],
+    },
+    {
+        title: 'Surprise birthday celebration',
+        date: 'February 2024',
+        description: 'A surprise birthday celebration for Prof. Costa, organized by the REALISE and DAS labs.',
+        photos: [
+            { src: 'img/surprise-birthday-2024-1.jpg' },
+            { src: 'img/surprise-birthday-2024-2.jpg' },
+            { src: 'img/surprise-birthday-2024-3.jpg' },
         ],
     },
 ];
