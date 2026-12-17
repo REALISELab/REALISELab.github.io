@@ -8,13 +8,10 @@ import TeamSlideshow from "./TeamSlideshow";
 const LATEST_NEWS_COUNT = 3;
 
 const RESEARCH_AREAS = [
-  { title: "AI Development Agents", href: "/ai4se" },
-  { title: "Software Performance Testing", href: "/performance-engineering" },
-  {
-    title: "Open-Source Software Development and Dependency Management",
-    href: "/dependency-management",
-  },
-  { title: "Maintenance and Reliability of AI-Based Systems", href: "/se4ai" },
+  { title: "Agentic Software Engineering", href: "/ai4se" },
+  { title: "Performance Testing", href: "/performance-engineering" },
+  { title: "Software Supply Chain", href: "/dependency-management" },
+  { title: "Reliability of AI Systems", href: "/se4ai" },
 ];
 
 const SECTION_HEADING = "!text-2xl lg:!text-3xl font-bold !mt-0 !mb-0";
