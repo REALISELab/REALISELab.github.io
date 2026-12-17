@@ -107,7 +107,7 @@ const config = {
            },
            {
             to: "/projects",
-             label: "Projects",
+             label: "Research",
              position: "left",
            },
            {
