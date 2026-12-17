@@ -1,96 +1,69 @@
 import React from "react";
 import Layout from "@theme/Layout";
-const projectslist = [
-  {
-    id: 1,
-    title: "Securing the Software Supply Chain",
-    href: "/dependency-management",
-    description:
-      "How to reduce the risks of developing and reusing open source software components? ",
-    imageUrl:
-      "img/software_supply_chain.jpg",
-    date: "Mar 16, 2020",
-    datetime: "2020-03-16",
-  },
-  {
-    id: 1,
-    title: "Building the Future of Performance Testing Methods",
-    href: "/performance-engineering",
-    description:
-      "How do we make our Performance Testing more agile?",
-    imageUrl:
-      "img/performance_engineering.jpg",
-    date: "Mar 16, 2020",
-    datetime: "2020-03-16",
-  },
-  {
-    id: 1,
-    title: "Reliably Engineering AI Systems",
-    href: "/se4ai",
-    description:
-      "How do we ensure our AI systems are reliable, safe, and secure?",
-    imageUrl:
-      "img/se4ai.png",
-    date: "Mar 16, 2020",
-    datetime: "2020-03-16",
-  },
-  {
-    id: 1,
-    title: "AI for Software Engineering",
-    href: "/ai4se",
-    description:
-      "How do we automate software engineering tasks?",
-    imageUrl:
-      "img/ai4se.png",
-    date: "Mar 16, 2020",
-    datetime: "2020-03-16",
-  },
-  // Add more projects here...
+import Link from "@docusaurus/Link";
+import useBaseUrl from "@docusaurus/useBaseUrl";
+import { ResearchAreas } from "../../content/ResearchAreas";
+
+// The four research areas, in the order the homepage lists them.
+const AREAS = [
+  { key: "agentic-software-engineering", to: "/ai4se", image: "img/ai4se.png" },
+  { key: "performance-testing", to: "/performance-engineering", image: "img/performance_engineering.jpg" },
+  { key: "software-supply-chain", to: "/dependency-management", image: "img/software_supply_chain.jpg" },
+  { key: "reliability-of-ai-systems", to: "/se4ai", image: "img/se4ai.png" },
 ];
 
-const projects = () => {
+function AreaCard({ area, to, image }) {
+  const src = useBaseUrl(image);
+  const ongoing = area.projects.filter((p) => p.status === "Ongoing");
+  const people = ongoing.flatMap((p) => p.people.map((person) => person.name));
   return (
-    <Layout>
-      <div className=" py-24 sm:py-32">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="mx-auto max-w-2xl text-center">
-            <h1>
-              Our Projects
-            </h1>
-            <p className="mt-2 text-lg leading-8 text-gray-600">
-              Learn more about our projects.
-            </p>
-          </div>
-          <div className="mx-auto mt-16 grid max-w-2xl auto-rows-fr grid-cols-1 gap-8 sm:mt-20 lg:mx-0 lg:max-w-none lg:grid-cols-3 ">
-            {projectslist.map((project) => (
-              <article
-                href={project.href}
-                key={project.id}
-                className="hover:scale-105 duration-300 relative isolate flex flex-col justify-end overflow-hidden rounded-2xl bg-gray-900 px-8 pb-8 pt-80 sm:pt-48 lg:pt-80"
-              >
-                <img
-                  src={project.imageUrl}
-                  alt=""
-                  className="absolute inset-0 -z-10 h-full w-full object-cover"
-                />
-                <div className="absolute inset-0 -z-10 bg-gradient-to-t from-gray-900 via-gray-900/40" />
-                <div className="absolute inset-0 -z-10 rounded-2xl ring-1 ring-inset ring-gray-900/10" />
-
-                <div className="flex flex-wrap items-center gap-y-1 overflow-hidden text-lg font-bold leading-6 text-white mb-4">
-                  <a href={project.href}>
-                    <span className="mr-8 text-white">{project.title}</span>
-                  </a>
-                </div>
-                <span className="text-gray-300 font-normal text-md">
-                  {project.description}
-                </span>
-              </article>
-            ))}
-          </div>
-        </div>
+    <Link
+      to={to}
+      className="group flex flex-col overflow-hidden rounded-2xl border border-solid border-gray-200 bg-white !text-inherit !no-underline transition-shadow hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC000] dark:border-gray-700 dark:bg-gray-800"
+    >
+      <div className="aspect-[16/7] overflow-hidden bg-black">
+        <img src={src} alt="" className="h-full w-full object-cover" loading="lazy" />
       </div>
+      <div className="flex flex-1 flex-col p-6">
+        <h2 className="!mb-2 !text-2xl !leading-tight">{area.title}</h2>
+        {people.length > 0 && (
+          <p className="!mb-4 flex-1 text-sm text-gray-600 dark:text-gray-400">
+            {ongoing.length} ongoing {ongoing.length === 1 ? "project" : "projects"} ·{" "}
+            {people.join(", ")}
+          </p>
+        )}
+        <span className="mt-auto self-start border-0 border-b-2 border-solid border-[#FFC000] font-semibold">
+          Explore {area.title} →
+        </span>
+      </div>
+    </Link>
+  );
+}
+
+export default function Projects() {
+  return (
+    <Layout
+      title="Research areas"
+      description="REALISE Lab studies how software is maintained and evolves, across four research areas."
+    >
+      <header className="bg-black px-4 py-10 text-white lg:px-8 lg:py-14">
+        <div className="mx-auto max-w-5xl">
+          <h1 className="!mb-0 !text-4xl !leading-tight !text-white lg:!text-5xl">
+            Research areas
+          </h1>
+          <p className="!mb-0 mt-4 max-w-3xl text-lg text-gray-300">
+            We study how software is maintained and evolves. Our work is organized in four
+            research areas, each made up of our students' projects.
+          </p>
+        </div>
+      </header>
+      <main className="mx-auto max-w-5xl px-4 py-10 lg:px-8">
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+          {AREAS.map(({ key, to, image }) => (
+            <AreaCard key={key} area={ResearchAreas[key]} to={to} image={image} />
+          ))}
+        </div>
+      </main>
     </Layout>
   );
-};
-
-export default projects;
+}

@@ -1,8 +1,9 @@
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import { DefaultPublications } from "../../content/Publications";
 import PublicationCard from "./PublicationCard";
 import {
   FACETS,
+  TOPIC_LABELS,
   applyFilters,
   emptySelection,
   facetOptionsFor,
@@ -70,6 +71,17 @@ export default function PublicationsBrowser() {
   const [selection, setSelection] = useState(emptySelection);
   const [showCitation, setShowCitation] = useState({});
   const [panelOpen, setPanelOpen] = useState(false);
+
+  // Preselect topics from the URL, e.g. /publications?topic=security, so
+  // research-area pages can link to their own slice of the list.
+  useEffect(() => {
+    const topics = new URLSearchParams(window.location.search)
+      .getAll("topic")
+      .filter((t) => t in TOPIC_LABELS);
+    if (topics.length > 0) {
+      setSelection((prev) => ({ ...prev, topics }));
+    }
+  }, []);
 
   const toggleValue = (facetKey, value) =>
     setSelection((prev) => {
@@ -163,7 +175,7 @@ export default function PublicationsBrowser() {
               </h2>
               <div className="border-t border-gray-200 dark:border-gray-700 pt-4">
                 {pubs.map((pub) => {
-                  const id = `${pub.year}-${pub.title}`;
+                  const id = `${pub.year}-${pub.type}-${pub.title}`;
                   return (
                     <PublicationCard
                       key={id}
